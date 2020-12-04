@@ -1,1 +1,2 @@
-- [Chess tactics explained](https://www.chesstactics.org/)
+- [Chess tactics explained](https://news.ycombinator.com/item?id=25236094)
+
